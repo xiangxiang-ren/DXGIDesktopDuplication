@@ -1,0 +1,11 @@
+/.vs/
+/x64/
+/DXGIDesk.*/
+/Release/
+/Debug/
+*.user
+*.suo
+*.pdb
+*.obj
+*.h264
+*.zip
